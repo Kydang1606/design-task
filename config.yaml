@@ -1,0 +1,17 @@
+report:
+  mode: weekly
+  year: 2026
+  week: 14
+
+email:
+  sender: your_email@gmail.com
+  password: your_app_password
+  receiver:
+    - boss@company.com
+
+google_sheet:
+  sheet_id: "YOUR_SHEET_ID"
+
+projects:
+  - Project A
+  - Project B
